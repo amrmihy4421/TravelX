@@ -1,0 +1,116 @@
+[
+  {
+    "id": "maldives",
+    "name": "The Maldives",
+    "country": "Maldives",
+    "category": "Beach",
+    "price": 2890,
+    "rating": 4.98,
+    "reviews": 324,
+    "tag": "Island escape",
+    "image": "photo-1514282401047-d79a71a590e8",
+    "description": "A necklace of coral islands where overwater villas, turquoise lagoons and slow days set the pace.",
+    "lat": 4.17521,
+    "lng": 73.50916,
+    "attractions": [
+      "North Malé Atoll",
+      "Baa Atoll Biosphere Reserve",
+      "Sunset dolphin cruise"
+    ]
+  },
+  {
+    "id": "switzerland",
+    "name": "Swiss Alps",
+    "country": "Switzerland",
+    "category": "Adventure",
+    "price": 2140,
+    "rating": 4.95,
+    "reviews": 218,
+    "tag": "Mountain air",
+    "image": "photo-1531366936337-7c912a4589a7",
+    "description": "Alpine villages, dramatic peaks and panoramic rail journeys make every turn unforgettable.",
+    "lat": 46.5592,
+    "lng": 8.5614,
+    "attractions": [
+      "Jungfraujoch",
+      "Lauterbrunnen Valley",
+      "Lake Brienz"
+    ]
+  },
+  {
+    "id": "bali",
+    "name": "Bali",
+    "country": "Indonesia",
+    "category": "Nature",
+    "price": 1680,
+    "rating": 4.91,
+    "reviews": 412,
+    "tag": "Tropical calm",
+    "image": "photo-1537996194471-e657df975ab4",
+    "description": "Find your rhythm among emerald rice terraces, soulful temples and warm island hospitality.",
+    "lat": -8.4095,
+    "lng": 115.1889,
+    "attractions": [
+      "Ubud rice terraces",
+      "Uluwatu Temple",
+      "Mount Batur"
+    ]
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "country": "France",
+    "category": "Cultural",
+    "price": 1950,
+    "rating": 4.89,
+    "reviews": 278,
+    "tag": "City of light",
+    "image": "photo-1502602898657-3e91760cbb34",
+    "description": "An effortless blend of grand boulevards, intimate cafés, remarkable art and timeless style.",
+    "lat": 48.8566,
+    "lng": 2.3522,
+    "attractions": [
+      "Eiffel Tower",
+      "Musée d’Orsay",
+      "Le Marais"
+    ]
+  },
+  {
+    "id": "egypt",
+    "name": "Egypt & Red Sea",
+    "country": "Egypt",
+    "category": "Cultural",
+    "price": 1370,
+    "rating": 4.92,
+    "reviews": 186,
+    "tag": "Ancient wonders",
+    "image": "photo-1539768942893-daf53e448371",
+    "description": "Trace the stories of ancient Egypt, then unwind beside the clear reefs of the Red Sea.",
+    "lat": 27.2579,
+    "lng": 33.8116,
+    "attractions": [
+      "Pyramids of Giza",
+      "Luxor Temple",
+      "Giftun Island"
+    ]
+  },
+  {
+    "id": "amalfi",
+    "name": "Amalfi Coast",
+    "country": "Italy",
+    "category": "Luxury",
+    "price": 2460,
+    "rating": 4.96,
+    "reviews": 193,
+    "tag": "Coastal living",
+    "image": "photo-1533587851505-d119e13fa0d7",
+    "description": "Cliffside villages, private boat days and long lunches above the deep blue Mediterranean.",
+    "lat": 40.6337,
+    "lng": 14.6026,
+    "attractions": [
+      "Positano",
+      "Ravello gardens",
+      "Capri by boat"
+    ]
+  }
+]

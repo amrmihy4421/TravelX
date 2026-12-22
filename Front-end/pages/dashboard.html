@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="dashboard — TravelX">
+    <title>dashboard | TravelX</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body class="dark account-shell">
+
+
+
+    <main class="dashboard account-dashboard">
+        <nav class="side-nav"><a class="account-brand" href="../../index.html" aria-label="TravelX home"><img
+                    class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png"
+                    alt="TravelX"></a><a class="account-identity" href="../pages/profile.html"><img
+                    class="account-avatar"
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=180&amp;q=82"
+                    alt=""><span><strong>My account</strong><small>Account settings</small></span></a>
+            <div class="side-nav-links"><a class="active" href="../pages/dashboard.html">Overview</a><a
+                    href="../pages/bookings.html">My bookings</a><a href="../pages/favorites.html">Favourites</a><a
+                    href="../pages/journeys.html">Travel globe</a><a href="../pages/profile.html">Profile &amp;
+                    settings</a></div><a href="#" class="logout side-logout">Log out <span aria-hidden="true"><svg
+                        class="icon" aria-hidden="true" focusable="false">
+                        <use href="../assets/icons.svg#log-out"></use>
+                    </svg></span></a>
+        </nav>
+        <section class="dash-main overview-main">
+            <div class="account-main-top"><span class="eyebrow">YOUR TRAVELX ACCOUNT</span><button
+                    class="icon-btn theme-toggle is-on" aria-label="Toggle light and dark theme"
+                    title="Toggle theme">☼</button></div>
+            <header class="overview-heading">
+                <div><span class="eyebrow">YOUR JOURNEYS, AT A GLANCE</span>
+                    <h1 class="section-title">Welcome back, Alex.</h1>
+                    <p class="muted">A little space to plan what’s next and revisit what you’ve loved.</p>
+                </div><a class="btn btn-gold overview-explore" href="../pages/destinations.html">Explore journeys
+                    <span><svg class="icon" aria-hidden="true" focusable="false">
+                            <use href="../assets/icons.svg#compass"></use>
+                        </svg></span></a>
+            </header>
+            <section class="overview-stat-grid" aria-label="Travel account summary">
+                <article class="overview-stat"><span class="overview-stat-icon">✳</span><span class="muted">All
+                        bookings</span><strong>0</strong><small>Across your journeys</small></article>
+                <article class="overview-stat"><span class="overview-stat-icon"><svg class="icon" aria-hidden="true"
+                            focusable="false">
+                            <use href="../assets/icons.svg#calendar-check"></use>
+                        </svg></span><span class="muted">Upcoming</span><strong>0</strong><small>Journeys ahead</small>
+                </article>
+                <article class="overview-stat"><span class="overview-stat-icon">✦</span><span
+                        class="muted">Completed</span><strong>0</strong><small>Stories collected</small></article>
+                <article class="overview-stat"><span class="overview-stat-icon">♡</span><span class="muted">Saved
+                        places</span><strong>0</strong><small>Waiting for you</small></article>
+            </section>
+            <div class="overview-content-grid">
+                <section class="overview-next-card">
+                    <div class="overview-section-heading">
+                        <div><span class="eyebrow">UP NEXT</span>
+                            <h2>Your next journey</h2>
+                        </div><a class="text-button" href="../pages/bookings.html">All bookings <span><svg class="icon"
+                                    aria-hidden="true" focusable="false">
+                                    <use href="../assets/icons.svg#arrow-right"></use>
+                                </svg></span></a>
+                    </div>
+                    <div class="overview-empty"><span class="overview-empty-icon"><svg class="icon" aria-hidden="true"
+                                focusable="false">
+                                <use href="../assets/icons.svg#compass"></use>
+                            </svg></span>
+                        <h3>Your next story starts somewhere.</h3>
+                        <p class="muted">Browse considered journeys and find the one that feels like yours.</p><a
+                            class="btn btn-forest" href="../pages/destinations.html">Discover destinations</a>
+                    </div>
+                </section>
+            </div>
+            <section class="overview-recent">
+                <div class="overview-section-heading">
+                    <div><span class="eyebrow">RECENT ACTIVITY</span>
+                        <h2>Your bookings</h2>
+                    </div><a class="text-button" href="../pages/bookings.html">View all <span><svg class="icon"
+                                aria-hidden="true" focusable="false">
+                                <use href="../assets/icons.svg#arrow-right"></use>
+                            </svg></span></a>
+                </div>
+                <div class="overview-no-bookings"><span>No bookings yet</span>
+                    <p class="muted">Your bookings will appear here once you plan your first journey.</p>
+                </div>
+            </section>
+        </section><template id="booking-row-template">
+            <article class="booking-row"><img data-booking-image src="" alt="">
+                <div><strong data-booking-title></strong>
+                    <div class="muted"><span data-booking-destination></span> · <span data-booking-date></span> · <span
+                            data-booking-guests></span> guests</div><span class="tag" data-booking-status></span>
+                </div>
+                <div class="row-action"><strong data-booking-total></strong><br><button
+                        class="btn btn-outline cancel-booking" type="button">Cancel booking</button><button
+                        class="booking-delete" type="button" aria-label="Delete cancelled booking"
+                        title="Delete cancelled booking">×</button></div>
+            </article>
+        </template><template id="overview-booking-list-template">
+            <div class="overview-booking-list"></div>
+        </template><template id="next-journey-template">
+            <article class="next-journey">
+                <div class="next-journey-image"><img data-next-image src="" alt=""><span class="next-journey-badge"
+                        data-next-status></span></div>
+                <div class="next-journey-content"><span class="muted"><span data-next-country></span> · <span
+                            data-next-duration></span> days</span>
+                    <h3 data-next-title></h3>
+                    <p><span data-next-date></span> · <span data-next-guests></span> guests</p>
+                    <div class="next-journey-footer"><strong data-next-total></strong><a class="btn btn-outline"
+                            href="../pages/bookings.html">View details</a></div>
+                </div>
+            </article>
+        </template>
+    </main>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="../js/main.js"></script>
+</body>
+
+</html>

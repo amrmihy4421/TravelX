@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en" class="motion-ready">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <base href="Front-end/">
+    <meta name="description"
+        content="Exceptional journeys designed around the way you dream, explore, and experience the world.">
+    <meta name="theme-color" content="#14251F">
+    <link rel="preconnect" href="https://images.unsplash.com">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <title>TravelX — Discover The World. Experience The Extraordinary.</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body class="dark">
+    <header class="topbar landing-nav" id="top">
+        <div class="container nav-inner"><a class="brand" href="#top" aria-label="TravelX home"><img
+                    class="brand-emblem" src="assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a>
+            <nav class="nav-links" id="landing-menu" aria-label="Main navigation"><a href="#top">Home</a><a
+                    href="#destinations">Destinations</a><a href="#about">About</a><a
+                    href="../index.html#experiences">Experiences</a><a href="#testimonials">Reviews</a><a
+                    href="#journal">Journal</a><a href="#contact">Contact</a>
+                <div class="mobile-account-links"><a class="mobile-login-link" href="pages/login.html">Log in</a><a
+                        class="mobile-signup-link" href="pages/register.html">Sign up</a></div>
+            </nav>
+            <div class="nav-actions"><button class="icon-btn theme-toggle" aria-label="Toggle dark mode"><svg
+                        class="theme-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M20.1 15.2A8.5 8.5 0 0 1 8.8 3.9 8.7 8.7 0 1 0 20.1 15.2Z"></path>
+                        <path d="m16.7 3.2.5 1.5 1.5.5-1.5.5-.5 1.5-.5-1.5-1.5-.5 1.5-.5.5-1.5Z"></path>
+                    </svg></button><a class="login-link" href="pages/login.html">Log in</a><button
+                    class="icon-btn mobile-toggle" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="landing-menu">☰</button></div>
+        </div>
+    </header>
+    <main>
+        <section class="ocean-hero is-night" id="hero" aria-label="Tropical ocean welcome">
+            <video class="ocean-video" autoplay="" muted="" loop="" playsinline="" preload="metadata"
+                poster="assets/videos/ocean-waves-poster.jpg" aria-hidden="true">
+                <source src="assets/videos/ocean-waves.mp4" type="video/mp4">
+            </video><video class="night-sky-video" muted="" loop="" playsinline="" preload="none"
+                src="assets/videos/hero/night-stars-hd.mp4" aria-hidden="true"></video><video class="meteor-video"
+                muted="" loop="" playsinline="" preload="none" src="assets/videos/hero/shooting-star.mp4"
+                aria-hidden="true"></video><video class="moon-video" muted="" loop="" playsinline="" preload="none"
+                src="assets/videos/hero/moon-closeup.mp4" aria-hidden="true"></video><span class="moon-halo"
+                aria-hidden="true"></span>
+            <div class="ocean-atmosphere" aria-hidden="true"></div>
+            <div class="container hero-shell">
+                <div class="ocean-copy"><span class="hero-kicker"><i></i> THE ART OF TRAVEL</span>
+                    <h1><span>Discover The World.</span><span>Experience The <i
+                                class="gold-italic">Extraordinary.</i></span></h1>
+                    <p>Where endless horizons meet extraordinary journeys.</p>
+                </div>
+            </div><a href="#search" class="scroll-cue" aria-label="10 percent off sale, scroll down to explore"><span
+                    class="scroll-sale-row"><span class="scroll-sale-mark"
+                        aria-label="10 percent"><strong>10%</strong></span><span class="scroll-sale-off">OFF</span><span
+                        class="scroll-sale-copy">SALE</span></span><span class="scroll-arrow"
+                    aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#chevron-down"></use></svg></span></a>
+        </section>
+        <section class="search-section" id="search" aria-label="Find a trip and special offer">
+            <div class="container">
+                <div class="search-intro"><span class="eyebrow">YOUR NEXT ESCAPE STARTS HERE</span>
+                    <h2>Find the trip that <em>feels like yours.</em></h2>
+                    <p>Choose your dates, pick a place, and let the good part begin.</p>
+                </div>
+                <form class="search-form landing-search" novalidate>
+                    <div class="field"><label for="search-destination">YOUR DESTINATION</label><input
+                            id="search-destination" name="destination" placeholder="Where would you like to go?"
+                            list="landing-destinations"><datalist id="landing-destinations">
+                            <option value="The Maldives"></option>
+                            <option value="The Swiss Alps"></option>
+                            <option value="Bali, Indonesia"></option>
+                            <option value="Paris, France"></option>
+                            <option value="Egypt &amp; the Red Sea"></option>
+                            <option value="Santorini"></option>
+                        </datalist></div>
+                    <div class="field"><label for="landing-start">CHECK IN</label><input id="landing-start" name="start"
+                            type="date" min="2026-12-03"></div>
+                    <div class="field"><label for="landing-end">CHECK OUT</label><input id="landing-end" name="end"
+                            type="date"></div>
+                    <div class="field"><label for="landing-guests">TRAVELLERS</label><select id="landing-guests"
+                            name="guests">
+                            <option value="2">2 travellers</option>
+                            <option value="1">1 traveller</option>
+                            <option value="3">3 travellers</option>
+                            <option value="4">4 travellers</option>
+                            <option value="5">5 travellers</option>
+                        </select></div><p id="landing-search-feedback" class="form-validation-error" role="alert"
+                        aria-live="assertive" hidden></p><button class="btn btn-forest search-submit" aria-label="Search journeys">Find
+                        your journey <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#search"></use></svg></span></button>
+                </form>
+                <div class="sale-banner">
+                    <div class="sale-visual" aria-hidden="true"><img
+                            src="https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                            alt="Overwater villas in the Maldives" loading="lazy"
+                            onerror="this.classList.add('image-failed')"></div>
+                    <div class="sale-copy"><span class="sale-kicker">A LITTLE SOMETHING EXTRA</span>
+                        <h2>Your next journey.<br><em>10% less.</em></h2>
+                        <p>Book any journey and use your code at checkout to save 10%.</p>
+                        <div class="sale-actions"><span class="sale-code">Use code <strong>TRAVELX10</strong></span><a
+                                class="sale-button" href="pages/trips.html">Explore journeys <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#compass"></use></svg></span></a>
+                        </div>
+                        <div class="sale-countdown" data-expires-at="2026-12-11T23:59:59+02:00" role="timer"
+                            aria-label="Offer countdown"><span class="sale-countdown-label">OFFER ENDS IN</span><span
+                                class="sale-countdown-part"><strong
+                                    class="sale-countdown-value">00</strong><small>DAYS</small></span><span
+                                class="sale-countdown-part"><strong
+                                    class="sale-countdown-value">00</strong><small>HRS</small></span><span
+                                class="sale-countdown-part"><strong
+                                    class="sale-countdown-value">00</strong><small>MIN</small></span><span
+                                class="sale-countdown-part"><strong
+                                    class="sale-countdown-value">00</strong><small>SEC</small></span></div>
+                    </div><span class="sale-discount" aria-label="10 percent off">10<small>% OFF</small></span>
+                </div>
+            </div>
+        </section>
+        <section class="destination-section section" id="destinations">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><span class="eyebrow">A WORLD WELL TRAVELLED</span>
+                        <h2 class="section-title">Places that stay<br><em>with you.</em></h2>
+                    </div>
+                    <p class="heading-note">A collection of remarkable corners, chosen for the feeling they leave
+                        behind. Find the one that feels like yours.</p>
+                </div>
+                <div class="destination-mosaic">
+                    <article class="editorial-place place-maldives reveal reveal-clip"><a class="place-image"
+                            href="pages/destination-details.html?id=maldives" aria-label="Explore The Maldives"><img
+                                src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&amp;fit=crop&amp;w=1600&amp;q=85"
+                                alt="The Maldives landscape" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span
+                                class="place-shade"></span></a><button class="place-favorite" data-fav="maldives"
+                            aria-label="Save The Maldives to favorites" aria-pressed="false">♡</button>
+                        <div class="place-copy"><span>Indian Ocean</span>
+                            <h3>The Maldives</h3>
+                            <p>Barefoot days, reef-blue waters and nights beneath an endless sky.</p>
+                            <div class="place-bottom"><small>JOURNEYS FROM <b>$2,890</b></small><a
+                                    href="pages/destination-details.html?id=maldives"
+                                    aria-label="Discover The Maldives">Discover <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a></div>
+                        </div>
+                    </article>
+                    <article class="editorial-place place-swiss reveal reveal-clip"><a class="place-image"
+                            href="pages/destination-details.html?id=switzerland"
+                            aria-label="Explore The Swiss Alps"><img
+                                src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                                alt="The Swiss Alps landscape" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span
+                                class="place-shade"></span></a><button class="place-favorite" data-fav="switzerland"
+                            aria-label="Save The Swiss Alps to favorites" aria-pressed="false">♡</button>
+                        <div class="place-copy"><span>Switzerland</span>
+                            <h3>The Swiss Alps</h3>
+                            <p>A slower way through high peaks, quiet lakes and alpine villages.</p>
+                            <div class="place-bottom"><small>JOURNEYS FROM <b>$2,140</b></small><a
+                                    href="pages/destination-details.html?id=switzerland"
+                                    aria-label="Discover The Swiss Alps">Discover <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a></div>
+                        </div>
+                    </article>
+                    <article class="editorial-place place-bali reveal reveal-clip"><a class="place-image"
+                            href="pages/destination-details.html?id=bali" aria-label="Explore Bali, Indonesia"><img
+                                src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                                alt="Bali, Indonesia landscape" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span
+                                class="place-shade"></span></a><button class="place-favorite" data-fav="bali"
+                            aria-label="Save Bali, Indonesia to favorites" aria-pressed="false">♡</button>
+                        <div class="place-copy"><span>Indonesia</span>
+                            <h3>Bali, Indonesia</h3>
+                            <p>Temple mornings, emerald terraces and the generous warmth of island life.</p>
+                            <div class="place-bottom"><small>JOURNEYS FROM <b>$1,680</b></small><a
+                                    href="pages/destination-details.html?id=bali"
+                                    aria-label="Discover Bali, Indonesia">Discover <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a></div>
+                        </div>
+                    </article>
+                    <article class="editorial-place place-paris reveal reveal-clip"><a class="place-image"
+                            href="pages/destination-details.html?id=paris" aria-label="Explore Paris, France"><img
+                                src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                                alt="Paris, France landscape" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span
+                                class="place-shade"></span></a><button class="place-favorite" data-fav="paris"
+                            aria-label="Save Paris, France to favorites" aria-pressed="false">♡</button>
+                        <div class="place-copy"><span>France</span>
+                            <h3>Paris, France</h3>
+                            <p>A city of grand gestures, intimate tables and beautiful everyday rituals.</p>
+                            <div class="place-bottom"><small>JOURNEYS FROM <b>$1,950</b></small><a
+                                    href="pages/destination-details.html?id=paris"
+                                    aria-label="Discover Paris, France">Discover <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a></div>
+                        </div>
+                    </article>
+                    <article class="editorial-place place-egypt reveal reveal-clip"><a class="place-image"
+                            href="pages/destination-details.html?id=egypt"
+                            aria-label="Explore Egypt &amp; the Red Sea"><img
+                                src="https://images.unsplash.com/photo-1539768942893-daf53e448371?auto=format&amp;fit=crop&amp;w=1100&amp;q=85"
+                                alt="Egypt &amp; the Red Sea landscape" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span
+                                class="place-shade"></span></a><button class="place-favorite" data-fav="egypt"
+                            aria-label="Save Egypt &amp; the Red Sea to favorites" aria-pressed="false">♡</button>
+                        <div class="place-copy"><span>Egypt</span>
+                            <h3>Egypt &amp; the Red Sea</h3>
+                            <p>Ancient stories by day, clear-water stillness by the shore.</p>
+                            <div class="place-bottom"><small>JOURNEYS FROM <b>$1,370</b></small><a
+                                    href="pages/destination-details.html?id=egypt"
+                                    aria-label="Discover Egypt &amp; the Red Sea">Discover <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a></div>
+                        </div>
+                    </article>
+                </div>
+                <div class="section-action"><span>Six of the many places we love</span><a class="text-arrow"
+                        href="pages/destinations.html">View all destinations <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a></div>
+            </div>
+        </section>
+        <section class="feeling-section" id="about">
+            <div class="container feeling-layout">
+                <div class="feeling-images reveal reveal-left">
+                    <div class="feeling-image main-feeling"><img
+                            src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;w=1200&amp;q=85"
+                            alt="A still turquoise lake among the mountains" loading="lazy"
+                            onerror="this.classList.add('image-failed')"><span class="image-caption">A morning in the
+                            Dolomites</span></div>
+                    <div class="feeling-image inset-feeling"><img
+                            src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                            alt="Soft ocean waves in warm light" loading="lazy"
+                            onerror="this.classList.add('image-failed')"><span class="image-stamp">TRAVEL<br>WELL</span>
+                    </div>
+                </div>
+                <div class="feeling-copy reveal reveal-right"><span class="eyebrow">THE TRAVELX EXPERIENCE</span>
+                    <h2 class="section-title">Travel is not just about places. <em>It's how they make you feel.</em>
+                    </h2>
+                    <p class="feeling-intro">The best journeys leave room for surprise. We bring considered details and
+                        local perspective together, then let the place do what it does best.</p>
+                    <div class="numbered-features">
+                        <div><span></span><b>Curated journeys</b><small>Thoughtfully shaped around you.</small></div>
+                        <div><span></span><b>Exceptional stays</b><small>Places with a story of their own.</small></div>
+                        <div><span></span><b>Personal experiences</b><small>Closer to the character of aplace.</small></div>
+                        <div><span></span><b>Seamless planning</b><small>Every detail, quietly taken care of.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="experience-section section" id="experiences" aria-label="Experiences along the road">
+            <div class="experience-road-backdrop" aria-hidden="true"><video class="experience-road-video" muted=""
+                    loop="" playsinline="" preload="none" poster="assets/videos/journey-road-poster.jpg">
+                    <source data-src="assets/videos/journey-road.mp4" type="video/mp4">
+                </video></div>
+            <div class="experience-road-shade" aria-hidden="true"></div>
+            <div class="container experience-content">
+                <div class="section-heading reveal">
+                    <div><span class="eyebrow">MOMENTS THAT MOVE YOU</span>
+                        <h2 class="section-title">Travel, in its<br><em>many moods.</em></h2>
+                    </div>
+                    <p class="heading-note">Every road opens a different kind of journey. Choose a feeling and follow
+                        it.</p>
+                </div>
+                <div class="journey-route"><svg class="journey-connectors" aria-hidden="true" viewBox="0 0 693 1096"
+                        width="693" height="1096">
+                        <path class="journey-connector" pathLength="1"
+                            d="M 173 142.073125 C 63 178.073125, 370 213.03125, 260 303.03125"
+                            style="stroke-dashoffset: 1;"></path>
+                        <path class="journey-connector-arrow" d="M -7 -5 L 0 0 L -7 5" style="opacity: 0;"
+                            transform="translate(173 142.0731201171875) rotate(0)"></path>
+                        <path class="journey-connector" pathLength="1"
+                            d="M 520 413.104375 C 630 449.104375, 323 484.0625, 433 574.0625"
+                            style="stroke-dashoffset: 1;"></path>
+                        <path class="journey-connector-arrow" d="M -7 -5 L 0 0 L -7 5" style="opacity: 0;"
+                            transform="translate(520 413.1043701171875) rotate(0)"></path>
+                        <path class="journey-connector" pathLength="1"
+                            d="M 173 684.135625 C 63 720.135625, 370 755.09375, 260 845.09375"
+                            style="stroke-dashoffset: 1;"></path>
+                        <path class="journey-connector-arrow" d="M -7 -5 L 0 0 L -7 5" style="opacity: 0;"
+                            transform="translate(173 684.1356201171875) rotate(0)"></path>
+                    </svg>
+                    <article class="journey-stop reveal" id="journey-stop-1">
+                        <div class="journey-stop-meta">ISLAND LIVING</div>
+                        <h3>Private Island Escapes</h3>
+                        <p>Let the tide set the pace.</p>
+                        <div class="journey-stop-actions"><a class="journey-destination"
+                                href="pages/destination-details.html?id=maldives">Discover The Maldives <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a><a
+                                class="journey-next" href="#journey-stop-2"
+                                aria-label="Continue to Mountain Adventures"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#chevron-down"></use></svg></a></div>
+                    </article>
+                    <article class="journey-stop reveal" id="journey-stop-2">
+                        <div class="journey-stop-meta">WILD &amp; WIDE</div>
+                        <h3>Mountain Adventures</h3>
+                        <p>Find your way above the ordinary.</p>
+                        <div class="journey-stop-actions"><a class="journey-destination"
+                                href="pages/destination-details.html?id=switzerland">Discover The Swiss Alps
+                                <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#search"></use></svg></i></a><a class="journey-next" href="#journey-stop-3"
+                                aria-label="Continue to Cultural Discoveries"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#chevron-down"></use></svg></a></div>
+                    </article>
+                    <article class="journey-stop reveal" id="journey-stop-3">
+                        <div class="journey-stop-meta">LOCAL STORIES</div>
+                        <h3>Cultural Discoveries</h3>
+                        <p>Go deeper into the places you meet.</p>
+                        <div class="journey-stop-actions"><a class="journey-destination"
+                                href="pages/destination-details.html?id=egypt">Discover Egypt &amp; the Red Sea
+                                <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a><a class="journey-next" href="#journey-stop-4"
+                                aria-label="Continue to Luxury City Breaks"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#chevron-down"></use></svg></a></div>
+                    </article>
+                    <article class="journey-stop reveal" id="journey-stop-4">
+                        <div class="journey-stop-meta">CITY NOTES</div>
+                        <h3>Luxury City Breaks</h3>
+                        <p>A few days, beautifully considered.</p>
+                        <div class="journey-stop-actions"><a class="journey-destination"
+                                href="pages/destination-details.html?id=paris">Discover Paris, France <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a><a
+                                class="journey-next" href="#signature-journey"
+                                aria-label="Continue to The journey of the season"><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#chevron-down"></use></svg></a></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="signature-journey" id="signature-journey">
+            <div class="signature-backdrop"><video class="signature-video" muted="" loop="" playsinline=""
+                    preload="none" poster="assets/videos/signature-maldives-poster.jpg" aria-hidden="true">
+                    <source src="assets/videos/signature-maldives.mp4" type="video/mp4">
+                </video></div>
+            <div class="signature-shade"></div>
+            <div class="signature-orbit orbit-one"></div>
+            <div class="signature-orbit orbit-two"></div>
+            <div class="container signature-content reveal"><span class="eyebrow">THE JOURNEY OF THE SEASON</span>
+                <h2>Your next<br><em>extraordinary escape.</em></h2>
+                <p>Slow down to island time. A private villa, the reef at your doorstep, and nothing on the agenda but
+                    the horizon.</p>
+                <div class="signature-details"><span><small>DESTINATION</small>THE
+                        MALDIVES</span><span><small>DURATION</small>7 NIGHTS</span><span><small>FROM</small>$2,890
+                        <small>PER PERSON</small></span></div><a class="btn btn-gold magnetic"
+                    href="pages/trip-details.html?id=maldives-retreat">Book this journey <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#calendar-check"></use></svg></span></a>
+            </div>
+            <div class="price-seal"><span>YOUR PRIVATE</span><strong>ISLAND<br>ESCAPE</strong><i>✳</i></div>
+        </section>
+        <section class="why-section section" aria-label="The TravelX difference">
+            <div class="why-backdrop" aria-hidden="true"><span class="why-shade"></span></div>
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><span class="eyebrow">THE TRAVELX DIFFERENCE</span>
+                        <h2 class="section-title">Considered, from<br><em>the very beginning.</em></h2>
+                    </div>
+                    <p class="heading-note">Good journeys feel effortless. Behind the scenes, every choice is made with
+                        care.</p>
+                </div>
+                <div class="benefit-carousel" role="region" aria-label="TravelX benefits"
+                    aria-roledescription="carousel">
+                    <div class="benefit-viewport">
+                        <div class="benefit-list">
+                            <article class="benefit" role="group" aria-roledescription="slide" aria-label="1 of 4"
+                                aria-hidden="false">
+                                <div>
+                                    <h3>Tailor-made journeys</h3>
+                                    <p>Made around your own pace, preferences and sense of wonder.</p>
+                                </div>
+                            </article>
+                            <article class="benefit" role="group" aria-roledescription="slide" aria-label="2 of 4"
+                                aria-hidden="true">
+                                <div>
+                                    <h3>Handpicked luxury stays</h3>
+                                    <p>Distinctive places selected for character, comfort and a true sense of place.</p>
+                                </div>
+                            </article>
+                            <article class="benefit" role="group" aria-roledescription="slide" aria-label="3 of 4"
+                                aria-hidden="true">
+                                <div>
+                                    <h3>Dedicated travel support</h3>
+                                    <p>A thoughtful human touch before, during and whenever you need us.</p>
+                                </div>
+                            </article>
+                            <article class="benefit" role="group" aria-roledescription="slide" aria-label="4 of 4"
+                                aria-hidden="true">
+                                <div>
+                                    <h3>Seamless booking</h3>
+                                    <p>One considered plan, with the details brought together beautifully.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="numbers-band">
+            <div class="container numbers-inner">
+                <div class="number-cell reveal"><strong><span class="count"
+                            data-count="120">0</span>+</strong><small>Destinations</small></div>
+                <div class="number-cell reveal"><strong><span class="count"
+                            data-count="15">0</span>K+</strong><small>Happy travellers</small></div>
+                <div class="number-cell reveal"><strong><span class="count"
+                            data-count="350">0</span>+</strong><small>Curated journeys</small></div>
+                <div class="number-cell reveal"><strong><span class="count"
+                            data-count="98">0</span>%</strong><small>Guest satisfaction</small></div>
+            </div>
+        </section>
+        <section class="testimonial-section section" id="testimonials">
+            <div class="container testimonial-layout">
+                <div class="testimonial-lead reveal"><span class="eyebrow">POSTCARDS FROM THE ROAD</span>
+                    <h2 class="section-title">The memories<br>we <em>make room for.</em></h2>
+                </div>
+                <div class="testimonial-stage reveal" aria-live="polite" tabindex="0">
+                    <article class="testimonial-slide active" data-slide="0" aria-hidden="false"><span
+                            class="quote-mark">“</span>
+                        <blockquote>The Maldives felt like a world of our own. Every quiet detail was taken care of,
+                            which let us be completely present.</blockquote>
+                        <div class="testimonial-person"><img
+                                src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=160&amp;q=85"
+                                alt="Portrait of Amelia &amp; James" loading="lazy"
+                                onerror="this.classList.add('image-failed')">
+                            <div><strong>Amelia &amp; James</strong><small>London, United Kingdom</small></div><span
+                                class="testimonial-trip">A private island week</span>
+                        </div>
+                    </article>
+                    <article class="testimonial-slide" data-slide="1" aria-hidden="true"><span
+                            class="quote-mark">“</span>
+                        <blockquote>We found the Switzerland we had imagined and then the one we could never have
+                            planned for ourselves.</blockquote>
+                        <div class="testimonial-person"><img
+                                src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&amp;fit=crop&amp;w=160&amp;q=85"
+                                alt="Portrait of Sofia M." loading="lazy" onerror="this.classList.add('image-failed')">
+                            <div><strong>Sofia M.</strong><small>Milan, Italy</small></div><span
+                                class="testimonial-trip">Alpine rail &amp; lakes</span>
+                        </div>
+                    </article>
+                    <article class="testimonial-slide" data-slide="2" aria-hidden="true"><span
+                            class="quote-mark">“</span>
+                        <blockquote>A beautiful rhythm of early temple visits, long lunches and evenings we did not want
+                            to end.</blockquote>
+                        <div class="testimonial-person"><img
+                                src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=160&amp;q=85"
+                                alt="Portrait of Daniel K." loading="lazy" onerror="this.classList.add('image-failed')">
+                            <div><strong>Daniel K.</strong><small>Toronto, Canada</small></div><span
+                                class="testimonial-trip">Bali, slowly</span>
+                        </div>
+                    </article>
+                    <div class="slider-controls"><button class="slider-dot active" aria-label="Show traveller story 1"
+                            aria-pressed="true"></button><button class="slider-dot" aria-label="Show traveller story 2"
+                            aria-pressed="false"></button><button class="slider-dot" aria-label="Show traveller story 3"
+                            aria-pressed="false"></button></div>
+                </div>
+            </div>
+        </section>
+        <section class="journal-section section" id="journal">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><span class="eyebrow">THE TRAVELX JOURNAL</span>
+                        <h2 class="section-title">A little inspiration<br><em>for the road.</em></h2>
+                    </div><a class="text-arrow heading-journal-link" href="pages/destinations.html">Explore the world
+                        with us <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a>
+                </div>
+                <div class="journal-grid">
+                    <article class="journal-story reveal"><a href="pages/destination-details.html?id=switzerland"
+                            class="journal-photo journal-photo-tall"><img
+                                src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                                alt="The most beautiful places to visit in 2027" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span class="journal-read">READ STORY
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#book-open"></use></svg></span></a>
+                        <div class="journal-meta"><span>PLACES</span><span>12 MAY 2026</span></div>
+                        <h3><a href="pages/destination-details.html?id=switzerland">The most beautiful places to visit
+                                in 2027</a></h3><a class="journal-link"
+                            href="pages/destination-details.html?id=switzerland">Read the story <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a>
+                    </article>
+                    <article class="journal-story reveal"><a href="pages/destination-details.html?id=maldives"
+                            class="journal-photo"><img
+                                src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                                alt="A guide to the world’s most private island escapes" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span class="journal-read">READ STORY
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#book-open"></use></svg></span></a>
+                        <div class="journal-meta"><span>ISLAND LIFE</span><span>28 APR 2026</span></div>
+                        <h3><a href="pages/destination-details.html?id=maldives">A guide to the world’s most private
+                                island escapes</a></h3><a class="journal-link"
+                            href="pages/destination-details.html?id=maldives">Read the story <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a>
+                    </article>
+                    <article class="journal-story reveal"><a href="pages/destination-details.html?id=switzerland"
+                            class="journal-photo"><img
+                                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                                alt="Discovering the hidden beauty of Switzerland" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span class="journal-read">READ STORY
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#book-open"></use></svg></span></a>
+                        <div class="journal-meta"><span>SLOW TRAVEL</span><span>06 APR 2026</span></div>
+                        <h3><a href="pages/destination-details.html?id=switzerland">Discovering the hidden beauty of
+                                Switzerland</a></h3><a class="journal-link"
+                            href="pages/destination-details.html?id=switzerland">Read the story <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-right"></use></svg></i></a>
+                    </article>
+                    <article class="journal-story reveal"><a href="pages/destination-details.html?id=bali"
+                            class="journal-photo"><img
+                                src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&amp;fit=crop&amp;w=1000&amp;q=85"
+                                alt="The art of travelling slowly, and seeing more" loading="lazy"
+                                onerror="this.classList.add('image-failed')"><span class="journal-read">READ STORY
+                                <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#book-open"></use></svg></span></a>
+                        <div class="journal-meta"><span>PERSPECTIVES</span><span>19 MAR 2026</span></div>
+                        <h3><a href="pages/destination-details.html?id=bali">The art of travelling slowly, and seeing
+                                more</a></h3><a class="journal-link" href="pages/destination-details.html?id=bali">Read
+                            the story <i><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#book-open"></use></svg></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="newsletter-section" id="newsletter">
+            <div class="newsletter-image"><img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&amp;fit=crop&amp;w=1600&amp;q=85"
+                    alt="A winding road through an open landscape" loading="lazy"
+                    onerror="this.classList.add('image-failed')"></div>
+            <div class="newsletter-overlay"></div>
+            <div class="container newsletter-content reveal"><span class="eyebrow">LET THE WORLD INSPIRE YOU</span>
+                <h2>Somewhere wonderful<br>is calling.</h2>
+                <p>Receive travel inspiration, exclusive journeys, and carefully selected experiences.</p>
+                <form novalidate class="newsletter-form landing-newsletter"><label class="sr-only" for="newsletter-email">Email
+                        address</label><input id="newsletter-email" type="email" name="email"
+                        placeholder="Your email address" required=""><button class="btn btn-gold">Sign me up
+                        <span><svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#send"></use></svg></span></button></form><small class="newsletter-feedback" aria-live="polite">A considered
+                    note, now and then. Unsubscribe any time.</small>
+            </div><span class="newsletter-side-note">LET THE HORIZON FIND YOU</span>
+        </section>
+    </main>
+    <footer class="landing-footer" id="contact">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand-column"><a class="brand" href="#top" aria-label="TravelX home"><img
+                            class="brand-emblem" src="assets/images/Luxury%20TravelX%20Globe%20Emblem.png"
+                            alt="TravelX"></a>
+                    <p>The world, thoughtfully yours.<br>Journeys made for the way you want to feel.</p>
+                    <div class="social-links"><a href="https://instagram.com" aria-label="Instagram">ig</a><a
+                            href="https://pinterest.com" aria-label="Pinterest">p</a><a href="https://facebook.com"
+                            aria-label="Facebook">f</a></div>
+                </div>
+                <div class="footer-links">
+                    <h3>EXPLORE</h3><a href="pages/destinations.html">Destinations</a><a
+                        href="../index.html#experiences">Experiences</a><a href="#journal">Travel journal</a><a
+                        href="pages/search-results.html">Search journeys</a>
+                </div>
+                <div class="footer-links">
+                    <h3>TRAVELX</h3><a href="#about">Our approach</a><a href="#testimonials">Traveller stories</a><a
+                        href="pages/register.html">Join TravelX</a><a href="pages/profile.html">Your account</a>
+                </div>
+                <div class="footer-links">
+                    <h3>DEVELOPERS</h3><a href="pages/developers.html">Meet the team</a>
+                </div>
+                <div class="footer-links">
+                    <h3>WE'RE HERE</h3><a href="mailto:jfkghodiks@gmail.com">jfkghodiks@gmail.com</a><a
+                        href="tel:+201004062440">+20 1004062440</a><span>Available around the world,<br>whenever you
+                        need us.</span>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 TRAVELX JOURNEYS</span><span>MADE FOR THE WAY YOU WANT TO
+                    FEEL</span><a href="#top">BACK TO THE BEGINNING <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons.svg#arrow-up"></use></svg></a></div>
+        </div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div><button class="back-top" aria-label="Back to top"><span
+            class="back-top-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false">
+                <path d="M12 19V5M6.5 10.5 12 5l5.5 5.5"></path>
+            </svg></span><span class="back-top-label">BACK TO TOP</span></button>
+    <div class="page-wash" aria-hidden="true"></div>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>

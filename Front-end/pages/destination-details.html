@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="destination details — TravelX">
+    <title>destination details | TravelX</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+
+<body class="dark">
+    <header class="topbar">
+        <div class="container nav-inner"><a class="brand" href="../../index.html" aria-label="TravelX home"><img
+                    class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a>
+            <nav class="nav-links" id="site-menu" aria-label="Main navigation"><a href="../../index.html">Home</a><a
+                    href="../pages/destinations.html">Destinations</a><a href="../../index.html#about">About</a><a
+                    href="../../index.html#experiences">Experiences</a><a
+                    href="../../index.html#testimonials">Reviews</a><a href="../../index.html#journal">Journal</a><a
+                    href="../../index.html#contact">Contact</a></nav>
+            <div class="nav-actions"><button class="icon-btn theme-toggle is-on" aria-label="Toggle theme">☼</button><a
+                    class="account-chip" aria-label="Log in" href="../pages/login.html"><svg
+                        class="icon guest-login-icon" aria-hidden="true" focusable="false">
+                        <use href="../assets/icons.svg#log-in"></use>
+                    </svg><img class="account-avatar" alt="" hidden><span>Log in</span></a><button
+                    class="icon-btn mobile-toggle" aria-label="Open menu" aria-expanded="false"
+                    aria-controls="site-menu">☰</button></div>
+        </div>
+    </header>
+
+
+
+    <main>
+        <section class="detail-hero"
+            style="background-image:linear-gradient(0deg,#101a16aa,transparent),url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&amp;fit=crop&amp;w=1700&amp;q=82')">
+            <div class="container"><span class="eyebrow">Maldives · Beach</span>
+                <h1 class="section-title" style="color:white;font-size:4rem">The Maldives</h1>
+                <p>★ 4.98 · 324 thoughtful traveller reviews</p>
+            </div>
+        </section>
+        <div class="container content-section">
+            <div class="detail-layout">
+                <div><span class="eyebrow">A sense of place</span>
+                    <h2 class="section-title">Discover The Maldives</h2>
+                    <p class="muted">A necklace of coral islands where overwater villas, turquoise lagoons and slow days
+                        set the pace.</p>
+                    <div class="gallery"><img
+                            src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&amp;fit=crop&amp;w=800&amp;q=82"
+                            alt="The Maldives view 1" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.style.background='#d9ded8'"><img
+                            src="https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&amp;fit=crop&amp;w=800&amp;q=82"
+                            alt="The Maldives view 2" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.style.background='#d9ded8'"><img
+                            src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=800&amp;q=82"
+                            alt="The Maldives view 3" loading="lazy"
+                            onerror="this.style.display='none';this.parentElement.style.background='#d9ded8'"></div>
+                            <br><br>
+                    <h2 class="section-title" style="font-size:2rem;margin-top:35px">A few highlights</h2>
+                    <ul>
+                        <li>North Malé Atoll</li>
+                        <li>Baa Atoll Biosphere Reserve</li>
+                        <li>Sunset dolphin cruise</li>
+                    </ul>
+                    <h2 class="section-title" style="font-size:2rem;margin-top:35px">Journeys here</h2>
+                    <article class="booking-row"><a href="../pages/trip-details.html?id=maldives-retreat"><img
+                                src="https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&amp;fit=crop&amp;w=400&amp;q=82"
+                                alt="Private Island Retreat" loading="lazy"
+                                onerror="this.style.display='none';this.parentElement.style.background='#d9ded8'"></a>
+                        <div><a href="../pages/trip-details.html?id=maldives-retreat"><strong>Private Island
+                                    Retreat</strong></a>
+                            <div class="muted">7 days · from $2,890</div>
+                        </div><a class="btn btn-outline row-action"
+                            href="../pages/trip-details.html?id=maldives-retreat">View trip <svg class="icon"
+                                aria-hidden="true" focusable="false">
+                                <use href="../assets/icons.svg#arrow-right"></use>
+                            </svg></a>
+                    </article>
+                    <h2 class="section-title" style="font-size:2rem;margin-top:35px">Find it on the map</h2>
+                    <div class="map">
+                        <div id="map" data-lat="4.17521" data-lng="73.50916" data-name="The Maldives"></div>
+                    </div>
+                </div>
+                <aside class="panel"><span class="eyebrow">Make it yours</span>
+                    <h3 class="section-title" style="font-size:1.8rem">From $2,890</h3>
+                    <p class="muted">per person · thoughtfully planned</p>
+                    <p>★★★★★ &nbsp; 4.98 (324 reviews)</p><button class="btn btn-gold" style="width:100%"
+                        data-destination-search>Explore trips ?</button><button class="btn btn-outline"
+                        style="width:100%;margin-top:10px" data-fav="maldives">♡</button>
+                </aside>
+            </div>
+        </div><template id="attraction-template">
+            <li></li>
+        </template><template id="trip-row-template">
+            <article class="booking-row"><a href="../pages/trip-details.html?id=maldives-retreat"><img
+                        src="https://images.unsplash.com/photo-1540202404-a2f29016b523?auto=format&amp;fit=crop&amp;w=400&amp;q=82"
+                        alt="Private Island Retreat" loading="lazy"
+                        onerror="this.style.display='none';this.parentElement.style.background='#d9ded8'"></a>
+                <div><a href="../pages/trip-details.html?id=maldives-retreat"><strong>Private Island
+                            Retreat</strong></a>
+                    <div class="muted">7 days · from $2,890</div>
+                </div><a class="btn btn-outline row-action" href="../pages/trip-details.html?id=maldives-retreat">View
+                    trip <svg class="icon" aria-hidden="true" focusable="false">
+                        <use href="../assets/icons.svg#arrow-right"></use>
+                    </svg></a>
+            </article>
+        </template>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand" href="../../index.html" style="color:white"><img class="brand-emblem"
+                            src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a>
+                    <p class="muted">The world, thoughtfully yours.<br>Journeys made for the way you want to feel.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4><a href="../pages/destinations.html">Destinations</a><a
+                        href="../../index.html#experiences">Experiences</a><a href="../pages/dashboard.html">Your
+                        trips</a>
+                </div>
+                <div>
+                    <h4>TravelX</h4><a href="../../index.html#about">Our story</a><a
+                        href="../../index.html#contact">Contact</a><a href="../pages/profile.html">Profile</a>
+                </div>
+                <div>
+                    <h4>Stay inspired</h4>
+                    <p class="muted">Thoughtful travel notes, occasionally.</p>
+                    <form novalidate class="newsletter-form"><input type="email" name="email" required=""
+                            placeholder="Email address" aria-label="Email address"><button
+                            class="btn btn-gold">Join</button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2025 TravelX. A thoughtful way to see the world.</div>
+        </div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="../js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="en" ><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="bookings — TravelX">
+    <title>bookings | TravelX</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body class="dark account-shell">
+    
+
+
+<main class="dashboard account-dashboard"><nav class="side-nav"><a class="account-brand" href="../../index.html" aria-label="TravelX home"><img class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a><a class="account-identity" href="../pages/profile.html"><img class="account-avatar" alt="" hidden><span><strong>My account</strong><small>Account settings</small></span></a><div class="side-nav-links"><a  href="../pages/dashboard.html">Overview</a><a class="active" href="../pages/bookings.html">My bookings</a><a  href="../pages/favorites.html">Favourites</a><a  href="../pages/journeys.html">Travel globe</a><a  href="../pages/profile.html">Profile &amp; settings</a></div><a href="#" class="logout side-logout">Log out <span aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#log-out"></use></svg></span></a></nav>
+       <section class="dash-main profile-main">
+           <div class="account-main-top">
+               <span class="eyebrow">YOUR TRAVELX ACCOUNT</span>
+               <button class="icon-btn theme-toggle is-on" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button>
+           </div>
+           <span class="eyebrow">Every journey</span>
+           <h1 class="section-title">My bookings</h1>
+           <div class="filters">
+               <select id="booking-filter" aria-label="Filter bookings">
+                   <option value="all">All bookings</option>
+                   <option>Upcoming</option>
+                   <option>Completed</option>
+                   <option>Cancelled</option>
+               </select>
+           </div>
+           <div id="booking-list" aria-live="polite"><div class="empty"><h3>No bookings yet</h3>
+               <p class="muted">Your next story is waiting to be written.</p><a class="btn btn-gold" href="../pages/destinations.html">Explore destinations</a>
+           </div></div>
+       </section>
+   <template id="booking-editor-template"><article class="booking-row"><img data-booking-image src="" alt=""><div><strong data-booking-title></strong><div class="muted"><span data-booking-destination></span> · <span data-booking-date></span> · <span data-booking-guests></span> guests</div><span class="tag" data-booking-status></span></div><div class="row-action"><strong data-booking-total></strong><br><button class="btn btn-outline edit-booking" type="button" aria-expanded="false">Edit booking</button><button class="btn btn-outline cancel-booking" type="button">Cancel booking</button><button class="booking-delete" type="button" aria-label="Delete cancelled booking" title="Delete cancelled booking">×</button></div><div class="booking-edit-panel" hidden><form novalidate class="booking-edit-form"><label>Travel date<input class="form-control" name="date" type="date" required></label><label>Number of guests<input class="form-control" name="guests" type="number" min="1" max="20" required></label><label>Traveller name<input class="form-control" name="traveller" type="text" maxlength="150" required></label><label>Phone number<input class="form-control" name="phone" type="tel" maxlength="40" required></label><div class="booking-edit-actions"><button class="btn btn-gold" type="submit">Save changes</button><button class="btn btn-outline close-booking-edit" type="button">Cancel</button></div></form></div></article></template><template id="bookings-error-template"><div class="empty"><h3>Could not refresh bookings</h3><p class="muted" data-error></p><button type="button" class="btn btn-outline" id="retry-bookings">Try again</button></div></template><template id="bookings-empty-template"><div class="empty"><h3>No bookings yet</h3><p class="muted">Your next story is waiting to be written.</p><a class="btn btn-gold" href="../pages/destinations.html">Explore destinations</a></div></template><template id="booking-filter-empty-template"><div class="empty"><h3>No bookings in this category.</h3></div></template></main><div class="toast" role="status" aria-live="polite"></div><script type="module" src="../js/main.js"></script></body></html>

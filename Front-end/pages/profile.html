@@ -1,0 +1,113 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="profile — TravelX">
+    <title>profile | TravelX</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body class="dark account-shell">
+    <main class="dashboard account-dashboard">
+        <nav class="side-nav"><a class="account-brand" href="../../index.html" aria-label="TravelX home"><img
+                    class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png"
+                    alt="TravelX"></a><a class="account-identity" href="../pages/profile.html"><img
+                    class="account-avatar"
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=180&amp;q=82"
+                    alt=""><span><strong>My account</strong><small>Account settings</small></span></a>
+            <div class="side-nav-links"><a href="../pages/dashboard.html">Overview</a><a
+                    href="../pages/bookings.html">My bookings</a><a href="../pages/favorites.html">Favourites</a><a
+                    href="../pages/journeys.html">Travel globe</a><a class="active" href="../pages/profile.html">Profile
+                    &amp; settings</a></div><a href="#" class="logout side-logout">Log out <span
+                    aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#log-out"></use></svg></span></a>
+        </nav>
+        <section class="dash-main profile-main">
+            <div class="account-main-top"><span class="eyebrow">YOUR TRAVELX ACCOUNT</span><button
+                    class="icon-btn theme-toggle is-on" aria-label="Toggle light and dark theme"
+                    title="Toggle theme">☼</button></div>
+            <header class="profile-page-heading">
+                <div><span class="eyebrow">PROFILE &amp; PREFERENCES</span>
+                    <h1 class="section-title">Make it yours.</h1>
+                </div><span class="profile-step">ACCOUNT</span>
+            </header>
+            <div class="profile-settings-grid">
+                <form novalidate class="profile-card" id="profile-form">
+                    <div class="profile-card-heading">
+                        <div><span class="eyebrow">PERSONAL DETAILS</span>
+                            <h2>Your profile</h2>
+                        </div><span class="profile-private">PRIVATE</span>
+                    </div>
+                    <div class="avatar-editor"><img id="avatar-preview"
+                            src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=180&amp;q=82"
+                            alt="Profile photo">
+                        <div class="avatar-editor-copy"><strong>Profile photo</strong>
+                            <p>Use a clear image, up to 8 MB.</p>
+                            <div class="avatar-actions"><label class="btn btn-outline upload-photo"
+                                    for="avatar-file">Upload photo</label><input id="avatar-file"
+                                    class="visually-hidden" type="file" accept="image/jpeg,image/png,image/webp"><button
+                                    class="text-button" id="remove-photo" type="button">Remove</button></div>
+                        </div>
+                    </div>
+                    <div class="profile-fields"><label>Full name<input class="form-control" name="name" required=""
+                                autocomplete="name" value=""></label><label>Email address<input class="form-control"
+                                type="email" value="" readonly=""></label><label>Phone number<input class="form-control" name="phone"
+                                type="tel" autocomplete="tel" value=""
+                                placeholder="Add a contact number"></label><label>Country<input class="form-control"
+                                name="country" autocomplete="country-name" value=""
+                                placeholder="Where are you based?"></label></div>
+                    <div class="profile-save-row">
+                        <p id="profile-status" class="form-feedback" role="status" aria-live="polite"></p><button
+                            class="btn btn-gold" type="submit">Save profile <span><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#circle-check"></use></svg></span></button>
+                    </div>
+                </form>
+                <aside class="profile-side-stack">
+                    <section class="profile-info-card"><span class="profile-card-icon" aria-hidden="true">✳</span><span
+                            class="eyebrow">ACCOUNT SECURITY</span>
+                        <h2>Password reset</h2>
+                        <p>Your account is stored by the local TravelX server, with passwords protected as salted
+                            hashes. This is a presentation demo, not production authentication.</p><button class="text-button" type="button"
+                            id="profile-reset-password">Email me a password reset link <span><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#key"></use></svg></span></button>
+                        <p class="profile-security-status" id="password-reset-status" role="status" aria-live="polite">
+                        </p><a id="profile-reset-link" class="text-button" hidden>Open reset form</a>
+                    </section>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="../js/main.js"></script>
+    <section id="avatar-cropper" class="avatar-cropper" hidden role="dialog" aria-modal="true"
+        aria-labelledby="avatar-crop-title">
+        <div class="avatar-crop-dialog">
+            <header class="avatar-crop-header">
+                <div><span class="eyebrow">PROFILE PHOTO</span>
+                    <h2 id="avatar-crop-title">Crop your photo</h2>
+                </div>
+                <p>Drag the image to position it. Your photo will appear in a round frame.</p>
+            </header>
+            <div class="avatar-crop-content">
+                <div class="avatar-crop-stage"><canvas id="avatar-crop-canvas" width="480" height="480"
+                        aria-label="Drag to position your photo"></canvas>
+                    <div class="avatar-crop-circle" aria-hidden="true"></div>
+                </div>
+                <div class="avatar-crop-preview-wrap"><span class="eyebrow">PREVIEW</span><canvas
+                        id="avatar-crop-preview" width="112" height="112"
+                        aria-label="Preview of your profile photo"></canvas><label
+                        for="avatar-crop-zoom">Zoom</label><input id="avatar-crop-zoom" type="range" min="1" max="3"
+                        step="0.01" value="1"></div>
+            </div>
+            <div class="avatar-crop-actions"><button class="btn btn-outline" id="avatar-crop-cancel"
+                    type="button">Cancel</button><button class="btn btn-gold" id="avatar-crop-use" type="button">Use
+                    this photo</button></div>
+        </div>
+    </section>
+</body>
+
+</html>

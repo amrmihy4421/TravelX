@@ -1,0 +1,10 @@
+# Local account data contains personal information and authentication records.
+/Front-end/data/users.json
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.log

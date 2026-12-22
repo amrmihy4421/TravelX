@@ -1,0 +1,152 @@
+[
+  {
+    "id": "maldives-retreat",
+    "destinationId": "maldives",
+    "title": "Private Island Retreat",
+    "duration": 7,
+    "price": 2890,
+    "dates": "Year round",
+    "type": "Luxury",
+    "image": "photo-1540202404-a2f29016b523",
+    "included": [
+      "Six nights in an overwater villa",
+      "Daily breakfast",
+      "Seaplane transfers",
+      "Sunset sailing"
+    ],
+    "excluded": [
+      "International flights",
+      "Travel insurance"
+    ],
+    "itinerary": [
+      "Arrive in Malé and transfer by seaplane",
+      "Lagoon day and private snorkelling",
+      "Sunset sail and island dinner"
+    ]
+  },
+  {
+    "id": "alpine-rail",
+    "destinationId": "switzerland",
+    "title": "Alpine Rail & Lakes",
+    "duration": 6,
+    "price": 2140,
+    "dates": "May – October",
+    "type": "Adventure",
+    "image": "photo-1500530855697-b586d89ba3ee",
+    "included": [
+      "Boutique hotel stays",
+      "Scenic rail pass",
+      "Daily breakfast",
+      "Local guide"
+    ],
+    "excluded": [
+      "International flights",
+      "Lunch and dinner"
+    ],
+    "itinerary": [
+      "Arrive in Zürich",
+      "Ride to the Jungfrau region",
+      "Lake cruise and village walk"
+    ]
+  },
+  {
+    "id": "bali-soul",
+    "destinationId": "bali",
+    "title": "Bali, Slowly",
+    "duration": 8,
+    "price": 1680,
+    "dates": "Year round",
+    "type": "Nature",
+    "image": "photo-1518548419970-58e3b4079ab2",
+    "included": [
+      "Seven nights boutique stay",
+      "Airport transfers",
+      "Temple and rice terrace tour",
+      "Daily breakfast"
+    ],
+    "excluded": [
+      "International flights",
+      "Personal expenses"
+    ],
+    "itinerary": [
+      "Welcome to Ubud",
+      "Rice terrace and temple visit",
+      "Coast and sunset at Uluwatu"
+    ]
+  },
+  {
+    "id": "paris-weekend",
+    "destinationId": "paris",
+    "title": "A Parisian Long Weekend",
+    "duration": 4,
+    "price": 1950,
+    "dates": "Year round",
+    "type": "Cultural",
+    "image": "photo-1499856871958-5b9627545d1a",
+    "included": [
+      "Three nights in a design hotel",
+      "Museum entry",
+      "Breakfast",
+      "Seine evening cruise"
+    ],
+    "excluded": [
+      "Flights",
+      "Meals not listed"
+    ],
+    "itinerary": [
+      "Check in and neighbourhood stroll",
+      "Private art walk",
+      "Seine cruise and farewell dinner"
+    ]
+  },
+  {
+    "id": "egypt-discovery",
+    "destinationId": "egypt",
+    "title": "Nile to Red Sea",
+    "duration": 8,
+    "price": 1370,
+    "dates": "October – April",
+    "type": "Cultural",
+    "image": "photo-1548013146-72479768bada",
+    "included": [
+      "Cairo and Luxor hotels",
+      "Expert Egyptologist guide",
+      "Domestic transfer",
+      "Red Sea stay"
+    ],
+    "excluded": [
+      "International flights",
+      "Visa fees"
+    ],
+    "itinerary": [
+      "Giza plateau",
+      "Luxor temples",
+      "Red Sea reef escape"
+    ]
+  },
+  {
+    "id": "amalfi-coast",
+    "destinationId": "amalfi",
+    "title": "Amalfi by Sea",
+    "duration": 6,
+    "price": 2460,
+    "dates": "April – October",
+    "type": "Luxury",
+    "image": "photo-1516483638261-f4dbaf036963",
+    "included": [
+      "Sea-view hotel",
+      "Private boat day",
+      "Breakfast",
+      "Coast transfers"
+    ],
+    "excluded": [
+      "Flights",
+      "Some meals"
+    ],
+    "itinerary": [
+      "Arrive in Positano",
+      "Private boat to Capri",
+      "Ravello gardens"
+    ]
+  }
+]

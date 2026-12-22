@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" >
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="confirmation — TravelX">
+    <title>confirmation | TravelX</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body class="dark">
+    <header class="topbar">
+        <div class="container nav-inner"><a class="brand" href="../../index.html" aria-label="TravelX home"><img
+                    class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a>
+            <nav class="nav-links" id="site-menu" aria-label="Main navigation"><a href="../../index.html">Home</a><a
+                    href="../pages/destinations.html">Destinations</a><a href="../../index.html#about">About</a><a
+                    href="../../index.html#experiences">Experiences</a><a
+                    href="../../index.html#testimonials">Reviews</a><a href="../../index.html#journal">Journal</a><a
+                    href="../../index.html#contact">Contact</a></nav>
+            <div class="nav-actions"><button class="icon-btn theme-toggle is-on" aria-label="Toggle theme">☼</button><a
+                    class="account-chip" href="../pages/profile.html"><img class="account-avatar"
+                        src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=180&amp;q=82"
+                        alt=""><span>My account</span></a><button class="icon-btn mobile-toggle" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="site-menu">☰</button></div>
+        </div>
+    </header>
+    <main class="container content-section">
+        <section class="panel" id="confirmation" style="max-width:760px;margin:auto;text-align:center;padding:50px">
+            <span class="eyebrow">It’s official</span>
+            <h1 class="section-title">Your journey awaits.</h1>
+            <p class="form-feedback is-success" role="status">Your booking was saved to your account.</p>
+            <div style="text-align:left;background:var(--ivory);padding:24px;margin:28px 0">
+                <p>Booking reference <strong data-confirm="reference">—</strong></p>
+                <p>Journey <strong data-confirm="journey">Private Island Retreat · The Maldives</strong></p>
+                <p>Travel date <strong data-confirm="date">—</strong></p>
+                <p>Guests <strong data-confirm="guests">—</strong></p>
+                <p>Total <strong data-confirm="total">—</strong></p>
+            </div><a class="btn btn-gold" href="../pages/dashboard.html">Back to dashboard <svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#arrow-left"></use></svg></a> <button
+                class="btn btn-outline" id="print-confirm">Print confirmation</button>
+        </section>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand" href="../../index.html" style="color:white"><img class="brand-emblem"
+                            src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a>
+                    <p class="muted">The world, thoughtfully yours.<br>Journeys made for the way you want to feel.</p>
+                </div>
+                <div>
+                    <h4>Explore</h4><a href="../pages/destinations.html">Destinations</a><a
+                        href="../../index.html#experiences">Experiences</a><a href="../pages/dashboard.html">Your
+                        trips</a>
+                </div>
+                <div>
+                    <h4>TravelX</h4><a href="../../index.html#about">Our story</a><a
+                        href="../../index.html#contact">Contact</a><a href="../pages/profile.html">Profile</a>
+                </div>
+                <div>
+                    <h4>Stay inspired</h4>
+                    <p class="muted">Thoughtful travel notes, occasionally.</p>
+                    <form novalidate class="newsletter-form"><input type="email" name="email" required=""
+                            placeholder="Email address" aria-label="Email address"><button
+                            class="btn btn-gold">Join</button></form>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2025 TravelX. A thoughtful way to see the world.</div>
+        </div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="../js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Your TravelX globe and journey history.">
+    <title>Travel globe | TravelX</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+    <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@6.18.0/dist/maplibre-gl.css">
+</head>
+<body class="dark account-shell">
+        <main class="dashboard account-dashboard">
+            <nav class="side-nav"><a class="account-brand" href="../../index.html" aria-label="TravelX home"><img class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a><a class="account-identity" href="../pages/profile.html"><img class="account-avatar" alt="" hidden><span><strong>My account</strong><small>Account settings</small></span></a><div class="side-nav-links"><a class="" href="../pages/dashboard.html">Overview</a><a class="" href="../pages/bookings.html">My bookings</a><a class="" href="../pages/favorites.html">Favourites</a><a class="active" href="../pages/journeys.html">Travel globe</a><a class="" href="../pages/profile.html">Profile &amp; settings</a></div><a href="#" class="logout side-logout">Log out <span aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#log-out"></use></svg></span></a></nav>
+            <section class="dash-main journeys-main">
+                <div class="account-main-top">
+                    <span class="eyebrow">YOUR TRAVELX ACCOUNT</span>
+                    <button class="icon-btn theme-toggle is-on" aria-label="Toggle light and dark theme" title="Toggle theme">☼</button>
+                </div>
+                <header class="journeys-page-heading">
+                    <h1 class="section-title">Your journeys on Earth.</h1>
+                </header>
+                <section class="journey-globe-panel">
+                    <div class="journey-globe-layout">
+                        <div class="journey-globe-wrap">
+                            <div id="journey-globe-map" aria-label="Interactive globe map with visited and upcoming trip markers" role="application"></div>
+                        </div>
+                        <aside class="globe-side-legend">
+                            <span class="eyebrow">YOUR TRAVEL GLOBE</span>
+                            <h2>Your places.</h2>
+                            <div class="globe-legend">
+                                <span><i class="visited-dot"></i>Visited <b id="visited-count">0</b></span>
+                                <span><i class="upcoming-dot"></i>Upcoming <b id="upcoming-count">0</b></span>
+                            </div>
+                            <p class="globe-empty-note" role="status">booked destinations will appear here.</p>
+                            <p class="globe-hint">Zoom in to reveal city and region names. Select a place to focus the globe there.</p>
+                            <button type="button" data-globe-reset="" class="text-button globe-reset-link">Fit all journeys ↺</button>
+                        </aside>
+                    </div>
+                </section>
+            </section>
+        </main><template id="journey-route-stop-template"><li><button type="button" class="globe-route-stop"><span class="globe-route-stop-number"></span><span class="globe-route-stop-place"><strong></strong><small></small></span><time class="globe-route-stop-date"></time></button></li></template><div class="toast" role="status" aria-live="polite"></div><script type="module" src="../js/main.js"></script></body></html>

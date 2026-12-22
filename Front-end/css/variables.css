@@ -1,0 +1,19 @@
+:root {
+    --forest: #14251f;
+    --green: #26352e;
+    --gold: #c5a46d;
+    --ivory: #f6f3ec;
+    --white: #fff;
+    --muted: #777d75;
+    --ink: #17211c;
+    --line: rgba(20, 37, 31, .13);
+    --surface: #fff;
+    --dark: #101a16;
+    --dark-surface: #1d2b24;
+    --font-head: 'Playfair Display', Georgia, serif;
+    --font-body: 'Inter', Arial, sans-serif;
+    --space: clamp(1rem, 3vw, 2rem);
+    --shadow: 0 20px 60px rgba(20, 37, 31, .12);
+    --radius: 18px;
+    --ease: 260ms ease
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Browse considered journeys — TravelX">
+    <title>Trips | TravelX</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/components.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body class="dark">
+    <header class="topbar">
+        <div class="container nav-inner">
+            <a class="brand" href="../../index.html" aria-label="TravelX home">
+                <img class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX">
+            </a>
+            <nav class="nav-links" id="site-menu" aria-label="Main navigation">
+                <a href="../../index.html">Home</a>
+                <a href="../pages/destinations.html">Destinations</a>
+                <a href="../../index.html#about">About</a>
+                <a href="../../index.html#experiences">Experiences</a>
+                <a href="../../index.html#testimonials">Reviews</a>
+                <a href="../../index.html#journal">Journal</a>
+                <a href="../../index.html#contact">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn theme-toggle is-on" aria-label="Toggle theme">☼</button>
+                <a class="account-chip" aria-label="Log in" href="../pages/login.html">
+                    <svg class="icon guest-login-icon" aria-hidden="true" focusable="false"><use href="../assets/icons.svg#log-in"></use></svg>
+                    <img class="account-avatar" alt="" hidden>
+                    <span>Log in</span>
+                </a>
+                <button class="icon-btn mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">☰</button>
+            </div>
+        </div>
+    </header>
+    <main class="container trips-page">
+        <div class="page-head">
+            <span class="eyebrow">Considered journeys</span>
+            <h1 class="section-title">Trips</h1>
+            <p class="muted">A collection of thoughtfully planned journeys.</p>
+        </div>
+        <div class="filters">
+            <select id="trip-type-filter" aria-label="Filter by trip type">
+                <option value="">All trip types</option>
+                <option value="Luxury">Luxury</option>
+                <option value="Adventure">Adventure</option>
+                <option value="Nature">Nature</option>
+                <option value="Cultural">Cultural</option>
+            </select>
+            <select id="trip-duration-filter" aria-label="Filter by trip duration">
+                <option value="0">Any duration</option>
+                <option value="5">5+ days</option>
+                <option value="7">7+ days</option>
+            </select>
+            <select id="trip-price-filter" aria-label="Filter by maximum trip price">
+                <option value="0">Any price</option>
+                <option value="1800">Under $1,800</option>
+                <option value="2400">Under $2,400</option>
+            </select>
+            <select id="trip-sort" aria-label="Sort trips">
+                <option value="recommended">Recommended</option>
+                <option value="low">Price: low to high</option>
+                <option value="high">Price: high to low</option>
+            </select>
+        </div>
+        <div id="trips-grid" class="grid"></div>
+        <template id="trip-card-template">
+            <article class="card trip-card">
+                <div class="card-image">
+                    <a href="../pages/trip-details.html">
+                        <img src="../assets/images/travelx-difference-sunset.png" alt="" loading="lazy">
+                    </a>
+                </div>
+                <div class="card-body">
+                    <div class="card-meta"><span></span><span></span></div>
+                    <h3></h3>
+                    <p class="muted"></p>
+                    <div class="card-foot">
+                        <span>From <b class="price"></b> / person</span>
+                        <a class="btn btn-outline" href="../pages/trip-details.html">View trip</a>
+                    </div>
+                </div>
+            </article>
+        </template>
+        <template id="trip-empty-template">
+            <div class="empty" style="grid-column:1/-1">
+                <h3>No trips match those filters.</h3>
+                <p class="muted">Try changing one or more filters.</p>
+            </div>
+        </template>
+    </main>
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a class="brand" href="../../index.html" style="color:white"><img class="brand-emblem" src="../assets/images/Luxury%20TravelX%20Globe%20Emblem.png" alt="TravelX"></a>
+                    <p class="muted">The world, thoughtfully yours.<br>Journeys made for the way you want to feel.</p>
+                </div>
+                <div><h4>Explore</h4><a href="../pages/destinations.html">Destinations</a><a href="../../index.html#experiences">Experiences</a><a href="../pages/dashboard.html">Your trips</a></div>
+                <div><h4>TravelX</h4><a href="../../index.html#about">Our story</a><a href="../../index.html#contact">Contact</a><a href="../pages/profile.html">Profile</a></div>
+                <div><h4>Stay inspired</h4><p class="muted">Thoughtful travel notes, occasionally.</p><form novalidate class="newsletter-form"><input type="email" name="email" required placeholder="Email address" aria-label="Email address"><button class="btn btn-gold">Join</button></form></div>
+            </div>
+            <div class="footer-bottom">© 2025 TravelX. A thoughtful way to see the world.</div>
+        </div>
+    </footer>
+    <div class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>
